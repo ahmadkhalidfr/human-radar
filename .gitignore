@@ -1,0 +1,13 @@
+# Python
+__pycache__/
+*.pyc
+venv/
+.venv/
+
+# Saved empty-room scan (specific to each room)
+background.json
+
+# Editor / OS files
+.vscode/
+.idea/
+.DS_Store
