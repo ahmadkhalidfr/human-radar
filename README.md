@@ -300,7 +300,6 @@ python3 ~/human_radar/human_radar.py --max-people 2 --height 0.8
 ```
 Use `bash install_pi.sh --autostart` to start the radar automatically at boot. Use the official 5 V / 2.5 A power supply (the sensor is powered from the Pi's USB).
 
-Add a license before publishing.
 
 ## Acknowledgements
 - [Texas Instruments mmWave SDK and IWR6843ISK documentation](https://www.ti.com/tool/IWR6843ISK)
