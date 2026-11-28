@@ -96,8 +96,8 @@ human_radar/
 
 ### 1. Get the code
 ```bash
-git clone https://github.com/<your-username>/<your-repo>.git
-cd <your-repo>
+git clone https://github.com/ahmadkhalidfr/human-radar.git
+cd human-radar
 ```
 
 ### 2. Install the Python libraries
