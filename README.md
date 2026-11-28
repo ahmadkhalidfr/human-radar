@@ -300,15 +300,6 @@ python3 ~/human_radar/human_radar.py --max-people 2 --height 0.8
 ```
 Use `bash install_pi.sh --autostart` to start the radar automatically at boot. Use the official 5 V / 2.5 A power supply (the sensor is powered from the Pi's USB).
 
-## Future improvements
-- Forget a person's ID when they leave through a known doorway area.
-- Merge duplicate IDs faster.
-- Reject objects using the height profile of the points.
-- Support TI's **3D People Tracking** firmware for on-chip tracking and detecting very small movements such as breathing.
-- Combine with a camera or a second radar to remove blind spots.
-
-## License
-<!-- Choose a license (e.g. MIT) and add a LICENSE file: https://choosealicense.com -->
 Add a license before publishing.
 
 ## Acknowledgements
