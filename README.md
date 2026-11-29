@@ -11,7 +11,7 @@ https://github.com/user-attachments/assets/b0b88366-fbd4-44b9-8b41-4835585831bd
 
 ## 2 People Tracking Demo
 
-https://github.com/user-attachments/assets/973fc66b-afc4-477d-ba54-32d3d3f72d73
+https://github.com/user-attachments/assets/56747f4f-2ad0-462e-9a90-a945f553d99f
 
 
 
