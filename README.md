@@ -9,6 +9,10 @@ The sensor connects to a computer over USB; the program reads the radar data, wo
 
 https://github.com/user-attachments/assets/b0b88366-fbd4-44b9-8b41-4835585831bd
 
+## 2 People Tracking Demo
+
+https://github.com/user-attachments/assets/973fc66b-afc4-477d-ba54-32d3d3f72d73
+
 
 
 *Each person is shown as a coloured box with their ID (P1, P2, …), distance from the sensor and a trail of their recent movement.*
